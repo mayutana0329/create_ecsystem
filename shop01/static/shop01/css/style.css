@@ -1,0 +1,87 @@
+body {
+	font-family: 'Meiryo';
+	background-color: #fcfcfc;
+}
+
+.content {
+    width: 400px;
+	margin: 50px auto;
+	padding: 30px;
+	border: 1px solid #ccc;
+	background-color: #f5f5f5;
+	
+}
+
+.message {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-item {
+    margin-bottom: 20px;
+}
+
+.form-item label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-item input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    width: 40%;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    margin-top: 10px;
+}
+
+.btn-area {
+    text-align: center;
+}
+
+.login-btn2 {
+    display: block;
+    width: 40%;
+    margin: 10px auto;
+    padding: 12px;
+    background-color: #1976d2;
+    color: white;
+	border: none;
+    margin-top: 10px;
+}
+
+h3 {
+	text-align: center;
+}
+
+input, textarea {
+	border: 1px solid #666666;
+	width: 300px;
+	padding: 10px;
+}
+
+input[type=password] {
+	width: 150px;
+}
+
+
+/* .login-btn {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+} */
+
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+
+/* body {
+    background-color: red;
+} */

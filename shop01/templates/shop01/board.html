@@ -1,0 +1,38 @@
+{% load static %}
+<html>
+	<head>
+		<meta http-equiv='Content-Type' content='text/html; charset=UTF-8' />
+		<title>MessageBoard</title>
+		<link rel='stylesheet' type='text/css' href='{% static "shop01/css/style.css" %}' />
+	</head>
+	<body>
+        <div class="content">
+			<h3>MessageBoard</h3>
+			<div class="form">
+            <form action="{% url 'shop01:article_create'%}" method='POST'>
+                {%for field in form%}
+                    {{field.label}}
+                    {{field}}<br>
+                    {%if field.errors%}
+                        <p class="error">{{field.errors.0}}</p>
+                    {%endif%}    
+                {%endfor%}
+
+                <input type="submit" value="記事投稿" />
+			</form>
+			</div>
+        </div>
+        <div class="articles">
+            {% for article in article_list %}
+                <div class="article">
+                    <div class="article_content">
+                        投稿ID： {{article.id}}<br>
+                        投稿者名： {{article.name}}<br>
+                        投稿内容： {{article.content}}<br>
+                        投稿日時： {{article.created_at}}<br>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+	</body>
+</html>

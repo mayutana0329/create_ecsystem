@@ -1,0 +1,40 @@
+{% load static %}
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>商品検索</title>
+    <link rel="stylesheet" type="text/css" href="{% static 'shop01/css/style.css' %}" />
+</head>
+<body>
+    <div class="content">
+        <p class="message">商品の検索を行います。</p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <form class="form-item">
+                <select name="item">
+                    <option value="0">すべて</option>
+                    <option value="1" selected>帽子</option>
+                    <option value="2">鞄</option>
+                </select>
+                <p>
+                    キーワード：<input type="text" name="key">
+                </p>
+            </form>
+
+            <div class="btn-area">
+                <input type="submit" value="ログイン" class="login-btn">
+            </div>
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+        </form>
+
+        <p>
+            <a href="{% url 'shop01:registerUser' %}">会員登録</a>
+        </p>
+    </div>
+</body>
+</html>
